@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/banner-manga.jpg" width="100%" alt="Comadreja — independent development, with manga excerpts from Blood on the Tracks, Goodnight Punpun and We Did It." />
+<img src="assets/banner-cutout.jpg" width="100%" alt="Developer — manually cut-out characters from psychological seinen manga." />
 
 <br />
 
-<sub>Manga artwork: [Shuzo Oshimi / Kodansha](https://kodansha.us/series/blood-on-the-tracks/) · [Inio Asano / Shogakukan, VIZ Media](https://www.viz.com/blog/posts/a-story-about-falling-down) · [Hikaru Araki &amp; Muneyuki Kaneshiro / Kodansha](https://magazine.yanmaga.jp/c/bokutachigayarimasita/). All rights belong to their respective holders.</sub>
+<sub>Manga artwork: [Inio Asano / VIZ](https://www.viz.com/blog/posts/a-story-about-falling-down) · [Hikaru Araki &amp; Muneyuki Kaneshiro / Kodansha](https://magazine.yanmaga.jp/c/bokutachigayarimasita/) · [Hideo Yamamoto / Seven Seas](https://sevenseasentertainment.com/books/homunculus-omnibus-vol-1-2/) · [Naoki Urasawa / VIZ](https://www.viz.com/monster) · [Shin’ichi Sakamoto / Milky Way](https://www.milkywayediciones.com/blogs/news/the-climber-pasion-por-la-escalada). All rights belong to their respective holders.</sub>
 
 **Independent developer · Native software · Open source**
 
