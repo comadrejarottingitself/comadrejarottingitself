@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/banner-cast.jpg" width="100%" alt="Developer — manually cut-out characters from psychological manga." />
+<img src="assets/banner-mural.jpg" width="100%" alt="Developer — a mural of over thirty manually cut-out characters from original manga artwork." />
 
 <br />
 
-<sub>Manga artwork: [Shuzo Oshimi / The Flowers of Evil](https://kodansha.us/series/the-flowers-of-evil/) · [Shuzo Oshimi / Blood on the Tracks](https://kodansha.us/series/blood-on-the-tracks/) · [Inio Asano / VIZ](https://www.viz.com/blog/posts/a-story-about-falling-down) · [Hikaru Araki &amp; Muneyuki Kaneshiro / Kodansha](https://magazine.yanmaga.jp/c/bokutachigayarimasita/) · [Hideo Yamamoto / Seven Seas](https://sevenseasentertainment.com/books/homunculus-omnibus-vol-1-2/) · [Naoki Urasawa / VIZ](https://www.viz.com/monster) · [Shin’ichi Sakamoto / Milky Way](https://www.milkywayediciones.com/blogs/news/the-climber-pasion-por-la-escalada). All rights belong to their respective holders.</sub>
+<sub>Manga artwork: [Shuzo Oshimi / The Flowers of Evil](https://kodansha.us/series/the-flowers-of-evil/) · [Shuzo Oshimi / Blood on the Tracks](https://kodansha.us/series/blood-on-the-tracks/) · [Inio Asano / VIZ](https://www.viz.com/blog/posts/a-story-about-falling-down) · [Hikaru Araki &amp; Muneyuki Kaneshiro / Kodansha](https://magazine.yanmaga.jp/c/bokutachigayarimasita/) · [Hideo Yamamoto / Seven Seas](https://sevenseasentertainment.com/books/homunculus-omnibus-vol-1-2/) · [Naoki Urasawa / VIZ](https://www.viz.com/monster) · [Shin’ichi Sakamoto / Milky Way](https://www.milkywayediciones.com/blogs/news/the-climber-pasion-por-la-escalada) · [Taiyo Matsumoto / Sunny](https://www.viz.com/blog/posts/the-power-of-imagination-and-hope) · [Shuzo Oshimi / Inside Mari](https://www.denpa.pub/category/inside-mari) · [Tsukumizu / Girls’ Last Tour](https://yenpress.com/series/girls-last-tour) · [Inio Asano / Solanin](https://www.viz.com/solanin) · [Naoki Urasawa / 20th Century Boys](https://www.viz.com/naoki-urasawa-s-20th-century-boys) · [Kentaro Miura / Berserk](https://www.penguinrandomhouse.com/books/244496/berserk-volume-1-by-kentaro-miura/) · [Shin’ichi Sakamoto / Innocent](https://www.penguinrandomhouse.com/books/734733/innocent-omnibus-volume-1-by-written-and-illustrated-by-shinichi-sakamoto-translated-by-michael-gombos/). All rights belong to their respective holders.</sub>
 
 **Independent developer · Native software · Open source**
 
