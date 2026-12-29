@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="assets/banner-v2.jpg" width="100%" alt="comadreja — independent development. Native software for small devices and Linux." />
+<img src="assets/banner-manga.jpg" width="100%" alt="Comadreja — independent development, with manga excerpts from Blood on the Tracks, Goodnight Punpun and We Did It." />
 
 <br />
+
+<sub>Manga artwork: [Shuzo Oshimi / Kodansha](https://kodansha.us/series/blood-on-the-tracks/) · [Inio Asano / Shogakukan, VIZ Media](https://www.viz.com/blog/posts/a-story-about-falling-down) · [Hikaru Araki &amp; Muneyuki Kaneshiro / Kodansha](https://magazine.yanmaga.jp/c/bokutachigayarimasita/). All rights belong to their respective holders.</sub>
 
 **Independent developer · Native software · Open source**
 
