@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/banner-cutout.jpg" width="100%" alt="Developer — manually cut-out characters from psychological seinen manga." />
+<img src="assets/banner-cast.jpg" width="100%" alt="Developer — manually cut-out characters from psychological manga." />
 
 <br />
 
-<sub>Manga artwork: [Inio Asano / VIZ](https://www.viz.com/blog/posts/a-story-about-falling-down) · [Hikaru Araki &amp; Muneyuki Kaneshiro / Kodansha](https://magazine.yanmaga.jp/c/bokutachigayarimasita/) · [Hideo Yamamoto / Seven Seas](https://sevenseasentertainment.com/books/homunculus-omnibus-vol-1-2/) · [Naoki Urasawa / VIZ](https://www.viz.com/monster) · [Shin’ichi Sakamoto / Milky Way](https://www.milkywayediciones.com/blogs/news/the-climber-pasion-por-la-escalada). All rights belong to their respective holders.</sub>
+<sub>Manga artwork: [Shuzo Oshimi / The Flowers of Evil](https://kodansha.us/series/the-flowers-of-evil/) · [Shuzo Oshimi / Blood on the Tracks](https://kodansha.us/series/blood-on-the-tracks/) · [Inio Asano / VIZ](https://www.viz.com/blog/posts/a-story-about-falling-down) · [Hikaru Araki &amp; Muneyuki Kaneshiro / Kodansha](https://magazine.yanmaga.jp/c/bokutachigayarimasita/) · [Hideo Yamamoto / Seven Seas](https://sevenseasentertainment.com/books/homunculus-omnibus-vol-1-2/) · [Naoki Urasawa / VIZ](https://www.viz.com/monster) · [Shin’ichi Sakamoto / Milky Way](https://www.milkywayediciones.com/blogs/news/the-climber-pasion-por-la-escalada). All rights belong to their respective holders.</sub>
 
 **Independent developer · Native software · Open source**
 
