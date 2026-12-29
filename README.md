@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner-editorial.jpg" width="100%" alt="Developer — dark editorial banner with a large illustrated portrait on the right." />
+<img src="assets/banner-comadreja.jpg" width="100%" alt="Comadreja — Developer — dark editorial banner with a large illustrated portrait on the right." />
 
 <br />
 
