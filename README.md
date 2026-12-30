@@ -120,16 +120,16 @@ My projects are personal, open-source work. Development is AI-assisted; release 
 <strong>Total downloads</strong>
 </td>
 <td align="center" width="33%">
-<h2>30</h2>
+<h2>135</h2>
 <strong>Total contributions</strong>
 </td>
 </tr>
 </table>
 
-<sub>Public GitHub totals · 30 Dec 2026 · Downloads include all uploaded release assets, not unique users.</sub>
+<sub>GitHub totals · 30 Dec 2026 · Stars and downloads from public repositories. Downloads count all uploaded release assets, not unique users.</sub>
 
 <br />
-<sub>Contributions as shown on the public GitHub calendar.</sub>
+<sub>Contributions include public and private activity, as counted by GitHub over the past year.</sub>
 
 <br />
 
