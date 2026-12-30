@@ -6,21 +6,30 @@
 
 <sub>Portrait artwork supplied by the profile owner; all rights remain with the original artist.</sub>
 
-**Independent developer · Native software · Open source**
+**SOLO DEVELOPER · OPEN SOURCE · MANGA ENTHUSIAST**
 
 <p>
-<a href="https://github.com/comadrejarottingitself/Manga3DS"><img alt="Manga3DS" src="https://img.shields.io/badge/Manga3DS-0.2.5%20NOCTURNE-b52642?style=flat-square&logo=github&logoColor=white"></a>
+<a href="https://github.com/comadrejarottingitself/Manga3DS/releases/latest"><img alt="Manga3DS latest release" src="https://img.shields.io/github/v/release/comadrejarottingitself/Manga3DS?label=Manga3DS&color=b52642&style=flat-square&logo=github&logoColor=white"></a>
 <a href="https://github.com/comadrejarottingitself/manga-cli"><img alt="manga-cli" src="https://img.shields.io/badge/manga--cli-0.8.3-2b303b?style=flat-square&logo=gnubash&logoColor=white"></a>
 <a href="https://github.com/comadrejarottingitself?tab=repositories"><img alt="Public projects" src="https://img.shields.io/badge/Explore-public%20projects-2b303b?style=flat-square&logo=github&logoColor=white"></a>
 </p>
 
+[About](#about) · [Projects](#featured-work) · [Toolbox](#toolbox) · [Manga](#beyond-code)
+
 </div>
+
+---
 
 ## About
 
-I build small, practical applications for handheld consoles and Linux. My focus is on **responsive interfaces, careful resource management and a distinctive visual identity**, especially on hardware that has little room for waste.
+I'm **Comadreja**, an independent developer and a huge manga fan. I build applications I'd actually want to use, mainly for handheld consoles and Linux. I'm particularly drawn to making old hardware feel fast, useful and personal again.
 
-I maintain my public projects independently, prioritizing real-device testing, reproducible builds and feedback from the people using them.
+I care about performance, distinctive interfaces and open-source software. Manga3DS brings these interests together: a manga reader designed around the Nintendo 3DS itself.
+
+| Current focus | Development environment |
+| :--- | :--- |
+| Nintendo 3DS homebrew · manga readers | Linux · C++ · Python |
+| Reader performance · memory efficiency | devkitPro · Git · native testing |
 
 ---
 
@@ -39,9 +48,9 @@ I maintain my public projects independently, prioritizing real-device testing, r
 </td>
 <td valign="top">
 
-The NOCTURNE release focuses on a fluid reading experience and compatibility with limited hardware.
+**NOCTURNE** is a performance and design overhaul for the 3DS family, built for a smoother reading experience on limited hardware.
 
-- Six interface languages and five color themes
+- Six interface languages, five color themes
 - Four reading modes, offline chapters and progress tracking
 - Optimized chapter loading, memory use and page transitions
 - Native UI and in-app release checker
@@ -88,6 +97,23 @@ Built with Python and mpv, using a minimal dependency footprint and a configurab
 | **Reliability** | Test on emulators and real hardware where available. |
 | **Community** | Document changes, track issues and listen to feedback. |
 
+---
+
+## Beyond code
+
+I love manga, especially psychological stories that stay with you after the final chapter. I'm drawn to complex characters, unsettling atmosphere and honest ways of exploring human nature.
+
+**My reading shelf:**
+
+| Manga | Author |
+| :--- | :--- |
+| **Aku no Hana** | Shūzō Oshimi |
+| **Oyasumi Punpun** | Inio Asano |
+| **Chi no Wadachi** | Shūzō Oshimi |
+| **Bokutachi ga Yarimashita** | Muneyuki Kaneshiro & Hikaru Araki |
+
+---
+
 ## Development notes
 
 My projects are personal, open-source work. Development is AI-assisted; release decisions, real-device testing and support are part of my responsibility as maintainer. Constructive feedback and bug reports are always welcome.
@@ -96,7 +122,7 @@ My projects are personal, open-source work. Development is AI-assisted; release 
 
 <br />
 
-<sub><b>COMADREJA</b> · Built for the joy of making things work better.</sub>
+<sub><b>COMADREJA</b> · Read. Build. Repeat.</sub>
 
 <br />
 <a href="https://github.com/comadrejarottingitself?tab=repositories">Explore all public repositories</a>
