@@ -116,8 +116,8 @@ My projects are personal, open-source work. Development is AI-assisted; release 
 <strong>Total stars</strong>
 </td>
 <td align="center" width="33%">
-<h2>5,209</h2>
-<strong>Total app downloads</strong>
+<h2>5,295</h2>
+<strong>Total downloads</strong>
 </td>
 <td align="center" width="33%">
 <h2>30</h2>
@@ -126,7 +126,7 @@ My projects are personal, open-source work. Development is AI-assisted; release 
 </tr>
 </table>
 
-<sub>Public GitHub totals · 30 Dec 2026 · Downloads count installable release packages, not unique users.</sub>
+<sub>Public GitHub totals · 30 Dec 2026 · Downloads include all uploaded release assets, not unique users.</sub>
 
 <br />
 <sub>Contributions as shown on the public GitHub calendar.</sub>
