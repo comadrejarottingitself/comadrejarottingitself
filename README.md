@@ -14,7 +14,7 @@
 <a href="https://github.com/comadrejarottingitself?tab=repositories"><img alt="Public projects" src="https://img.shields.io/badge/Explore-public%20projects-2b303b?style=flat-square&logo=github&logoColor=white"></a>
 </p>
 
-[About](#about) · [Projects](#featured-work) · [Toolbox](#toolbox) · [Manga](#beyond-code)
+[About](#about) · [Projects](#featured-work) · [Toolbox](#toolbox) · [Stats](#statistics)
 
 </div>
 
@@ -99,26 +99,37 @@ Built with Python and mpv, using a minimal dependency footprint and a configurab
 
 ---
 
-## Beyond code
-
-I love manga, especially psychological stories that stay with you after the final chapter. I'm drawn to complex characters, unsettling atmosphere and honest ways of exploring human nature.
-
-**My reading shelf:**
-
-| Manga | Author |
-| :--- | :--- |
-| **Aku no Hana** | Shūzō Oshimi |
-| **Oyasumi Punpun** | Inio Asano |
-| **Chi no Wadachi** | Shūzō Oshimi |
-| **Bokutachi ga Yarimashita** | Muneyuki Kaneshiro & Hikaru Araki |
-
----
-
 ## Development notes
 
 My projects are personal, open-source work. Development is AI-assisted; release decisions, real-device testing and support are part of my responsibility as maintainer. Constructive feedback and bug reports are always welcome.
 
+---
+
+## Statistics
+
 <div align="center">
+
+<table>
+<tr>
+<td align="center" width="33%">
+<h2>34</h2>
+<strong>Total stars</strong>
+</td>
+<td align="center" width="33%">
+<h2>5,209</h2>
+<strong>Total app downloads</strong>
+</td>
+<td align="center" width="33%">
+<h2>30</h2>
+<strong>Total contributions</strong>
+</td>
+</tr>
+</table>
+
+<sub>Public GitHub totals · 30 Dec 2026 · Downloads count installable release packages, not unique users.</sub>
+
+<br />
+<sub>Contributions as shown on the public GitHub calendar.</sub>
 
 <br />
 
